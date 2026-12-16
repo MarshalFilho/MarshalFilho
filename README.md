@@ -30,7 +30,7 @@ Os dois primeiros têm código privado.
 
 **Back-end:** PHP (Laravel), Python (FastAPI), Kotlin (Spring Boot), PostgreSQL, Redis  
 **Front-end:** Vue 3, Nuxt 3, TypeScript, Pinia  
-**IA:** RAG (pgvector, embeddings, rerank), LangChain, LangGraph, avaliação de LLMs, guardrails, APIs Gemini, OpenAI e DeepSeek, Whisper, saídas estruturadas, Claude Code, GitHub Copilot
+**IA:** RAG (pgvector, embeddings, rerank), LangChain, LangGraph, avaliação de LLMs, guardrails, APIs Gemini, OpenAI e DeepSeek, Whisper, saídas estruturadas, Claude Code, GitHub Copilot  
 **Dados e automação:** Playwright, Supabase  
 **Testes e infra:** Cypress, JUnit, Vitest, Docker, GitHub Actions, Google Cloud Run, Prometheus, Grafana
 

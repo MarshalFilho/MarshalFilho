@@ -1,0 +1,194 @@
+{
+  "usuario": "MarshalFilho",
+  "nome": "Marshal Borges",
+  "cargo": "Desenvolvedor de IA & Back-end",
+  "local": "Goiânia, GO",
+  "frase": "Coloco LLMs, RAG e agentes de IA em produção, cuidando de custo, privacidade e confiabilidade da resposta.",
+  "chat": [
+    [
+      "user",
+      "quem é o Marshal?"
+    ],
+    [
+      "ia",
+      "Dev de IA e back-end em Goiânia."
+    ],
+    [
+      "ia",
+      "Hoje cuida da IA de um helpdesk"
+    ],
+    [
+      "ia",
+      "usado por grandes clientes."
+    ]
+  ],
+  "sobre": [
+    [
+      "AGORA",
+      "IA do HS Desk: agentes, RAG e automações em produção"
+    ],
+    [
+      "FOCO",
+      "LLMs em produção: custo, privacidade e guardrails"
+    ],
+    [
+      "NO AR",
+      "Fiquei no Azul, app de finanças com IA (fiqueinoazul.com.br)"
+    ],
+    [
+      "STACK",
+      "Python, FastAPI, LangGraph, Laravel, Kotlin, Vue/Nuxt"
+    ],
+    [
+      "IDIOMAS",
+      "Português nativo · Inglês fluente"
+    ]
+  ],
+  "ia_em_producao": [
+    {
+      "tag": "RAG · SEGURANÇA · PORTAL",
+      "titulo": "Assistente do portal",
+      "status": "em produção",
+      "texto": "Chat em que o cliente consulta os próprios chamados. A IA só recebe o que o cliente pode ver: nota interna e card oculto nunca saem do banco.",
+      "stack": [
+        "FastAPI",
+        "Laravel",
+        "Nuxt 3"
+      ],
+      "privado": true
+    },
+    {
+      "tag": "AGENTES · TRIAGEM · APROVAÇÃO",
+      "titulo": "Agentes sob demanda",
+      "status": "em deploy",
+      "texto": "O cliente pede um agente de IA; a IA recusa o que foge do escopo, agrupa pedidos iguais e abre um card com dados mascarados e aprovação.",
+      "stack": [
+        "LLM",
+        "Laravel",
+        "gpt-image"
+      ],
+      "privado": true
+    },
+    {
+      "tag": "RAG · PGVECTOR · AVALIAÇÃO",
+      "titulo": "RAG de suporte",
+      "status": "em produção",
+      "texto": "Reescrita da pergunta, rerank e citação das fontes, com a permissão de cada usuário aplicada na própria busca SQL. Avaliado com 51 perguntas reais.",
+      "stack": [
+        "pgvector",
+        "LangChain",
+        "Postgres"
+      ],
+      "privado": true
+    },
+    {
+      "tag": "AUTOMAÇÃO · ÁUDIO · TICKETS",
+      "titulo": "Automações de IA",
+      "status": "em produção",
+      "texto": "Reunião em áudio vira resumo com decisões e próximos passos; tickets ganham triagem automática, sentimento e notas de entrega.",
+      "stack": [
+        "Whisper",
+        "LangGraph",
+        "FastAPI"
+      ],
+      "privado": true
+    }
+  ],
+  "projetos": [
+    {
+      "tag": "FINANÇAS · IA · WHATSAPP",
+      "titulo": "Fiquei no Azul",
+      "status": "no ar",
+      "texto": "App de finanças lançado por mim: a IA lê a fatura em PDF de qualquer banco, e um bot de WhatsApp registra gastos por mensagem.",
+      "stack": [
+        "Kotlin",
+        "Spring",
+        "Vue 3",
+        "Gemini"
+      ],
+      "privado": true
+    },
+    {
+      "tag": "DADOS · SCRAPING · IA",
+      "titulo": "Biscuit Scraper",
+      "status": "freelance",
+      "texto": "Inteligência de mercado: coleta preços e estoque de marketplaces e gera diagnósticos com o Gemini em um painel.",
+      "stack": [
+        "Python",
+        "Playwright",
+        "Supabase",
+        "Nuxt 3"
+      ],
+      "privado": false
+    },
+    {
+      "tag": "CASE · RAG · RESTAURANTE",
+      "titulo": "Mesa iFood",
+      "status": "case técnico",
+      "texto": "Cardápio por QR Code com assistente de IA: o cliente tira dúvidas sobre os pratos com RAG, faz o pedido pela mesa e o restaurante acompanha tudo em um painel em tempo real.",
+      "stack": [
+        "Kotlin",
+        "Spring Boot",
+        "Vue 3",
+        "Gemini",
+        "RAG"
+      ],
+      "privado": true
+    }
+  ],
+  "stack": [
+    [
+      "IA",
+      [
+        "RAG",
+        "pgvector",
+        "LangChain",
+        "LangGraph",
+        "Gemini",
+        "OpenAI",
+        "DeepSeek",
+        "Whisper",
+        "Guardrails",
+        "Claude Code"
+      ]
+    ],
+    [
+      "BACK-END",
+      [
+        "Python",
+        "FastAPI",
+        "Laravel",
+        "Kotlin",
+        "Spring Boot",
+        "PostgreSQL",
+        "Redis"
+      ]
+    ],
+    [
+      "FRONT-END",
+      [
+        "Vue 3",
+        "Nuxt 3",
+        "TypeScript",
+        "Pinia"
+      ]
+    ],
+    [
+      "INFRA E TESTES",
+      [
+        "Docker",
+        "GitHub Actions",
+        "Cloud Run",
+        "Prometheus",
+        "Grafana",
+        "Cypress",
+        "Playwright"
+      ]
+    ]
+  ],
+  "contato": {
+    "email": "marshalfilho@gmail.com",
+    "site": "https://fiqueinoazul.com.br",
+    "linkedin": "https://www.linkedin.com/in/marshal-cardoso-25081b20a"
+  }
+}

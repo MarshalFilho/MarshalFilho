@@ -1,39 +1,44 @@
-# Marshal Borges
+<div align="center">
 
-Estudante de Engenharia de Software (Estácio, formatura prevista em jan/2028) e desenvolvedor full-stack de Goiânia. Construo produtos do banco de dados à tela, com Laravel, Python, Kotlin e Vue/Nuxt, e uso IA para ir da ideia ao produto no ar, cuidando de custo, privacidade dos dados e confiabilidade da resposta do modelo.
+<img src="assets/cabecalho.svg" alt="Marshal Borges — Desenvolvedor de IA & Back-end" width="100%"/>
 
-## O que eu construo
+<a href="https://www.linkedin.com/in/marshal-cardoso-25081b20a"><img src="https://img.shields.io/badge/LinkedIn-0d1a2e?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn"/></a>
+<a href="mailto:marshalfilho@gmail.com"><img src="https://img.shields.io/badge/E--mail-0d1a2e?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="E-mail"/></a>
+<a href="https://fiqueinoazul.com.br"><img src="https://img.shields.io/badge/Fiquei_no_Azul-0d1a2e?style=for-the-badge&logo=googlechrome&logoColor=34d399" alt="Fiquei no Azul"/></a>
 
-**[Fiquei no Azul](https://fiqueinoazul.com.br)** — app de controle financeiro pessoal, feito do zero e lançado por mim. Uma frase como "50 mercado ontem nubank 3x" vira um lançamento categorizado, a IA lê a fatura do cartão em PDF de qualquer banco e um bot de WhatsApp registra gastos por mensagem. Kotlin, Spring Boot, Vue 3 e PostgreSQL. Usa a API oficial do WhatsApp e tem CI com GitHub Actions, backup diário criptografado e monitoramento com Prometheus e Grafana.
+<br/><br/>
 
-**HS Desk (trabalho)** — na Hardsystem Informática, trabalho no HS Desk, uma plataforma de helpdesk multi-tenant, do back-end ao front-end:
-- **API (Laravel 11, DDD):** schemas de banco isolados por cliente, trilha de auditoria imutável com triggers do PostgreSQL, cobrança recorrente com Stripe e filas com Redis e Horizon.
-- **Front-end (Nuxt 3, Vue 3, TypeScript, Pinia):** quadro Kanban, editor de texto rico, painéis de SLA em tempo real e mais de 400 testes unitários e Cypress.
-- **Serviço de IA (FastAPI, LangChain, LangGraph):** resumo de reuniões a partir de áudio, triagem de tickets, análise de sentimento, tradução de Pull Requests em notas para clientes e um assistente RAG com pgvector, reescrita da pergunta, rerank e citação das fontes, respeitando a permissão de cada usuário. Avaliado com um conjunto de 51 perguntas reais.
+<img src="assets/secao-01.svg" alt="01 · Sobre mim" width="100%"/>
+<img src="assets/sobre.svg" alt="Desenvolvedor de IA e back-end em Goiânia. Hoje cuida da IA do HS Desk: agentes, RAG e automações em produção." width="100%"/>
 
-Também atuo na API do Eden (JWT, Pix) e no painel do dashboard de e-commerce.
+<br/><br/>
 
-**[Biscuit Scraper](https://github.com/MarshalFilho/biscuit_scraper)** — pipeline de inteligência de mercado: coleta preços e anúncios de marketplaces, organiza os dados e gera diagnósticos com o Gemini em um painel Nuxt 3.
+<img src="assets/secao-02.svg" alt="02 · IA em produção" width="100%"/>
+<img src="assets/ia-em-producao.svg" alt="Assistente do portal do cliente, agentes de IA sob demanda, RAG de suporte e automações de IA no HS Desk." width="100%"/>
 
-**NYC Property Violations** — pipeline ELT em Python que extraiu mais de 10 mil registros de um portal legado de Nova York e gerou um relatório limpo com Pandas.
+<br/><br/>
 
-Os dois primeiros têm código privado.
+<img src="assets/secao-03.svg" alt="03 · Projetos" width="100%"/>
+<img src="assets/projetos.svg" alt="Fiquei no Azul, Biscuit Scraper e Mesa iFood." width="100%"/>
 
-## Como eu trabalho com IA
+<br/><br/>
 
-- Uso IA onde ela ajuda de verdade e regras simples onde ela erraria: no Fiquei no Azul, o lançamento rápido é por regras (instantâneo, grátis e testável), e a IA fica para ler faturas e escrever relatórios.
-- Penso no custo desde o início: cota de uso por conta, modelo mais barato que dá conta e roteamento de usuários do plano gratuito para modelos gratuitos.
-- Trato a saída do modelo como dado não confiável: esquemas JSON estruturados, validação e nova tentativa, mascaramento de dados pessoais e defesa contra prompt injection.
-- Uso o Claude Code no dia a dia para construir e iterar rápido.
+<img src="assets/secao-04.svg" alt="04 · Stack" width="100%"/>
+<img src="assets/stack.svg" alt="IA, back-end, front-end, infraestrutura e testes." width="100%"/>
 
-## Stack
+<br/><br/>
 
-**Back-end:** PHP (Laravel), Python (FastAPI), Kotlin (Spring Boot), PostgreSQL, Redis  
-**Front-end:** Vue 3, Nuxt 3, TypeScript, Pinia  
-**IA:** RAG (pgvector, embeddings, rerank), LangChain, LangGraph, avaliação de LLMs, guardrails, APIs Gemini, OpenAI e DeepSeek, Whisper, saídas estruturadas, Claude Code, GitHub Copilot  
-**Dados e automação:** Playwright, Supabase  
-**Testes e infra:** Cypress, JUnit, Vitest, Docker, GitHub Actions, Google Cloud Run, Prometheus, Grafana
+<img src="assets/secao-05.svg" alt="05 · Atividade" width="100%"/>
+<img src="assets/metricas.svg" alt="Contribuições no último ano, incluindo repositórios privados." width="100%"/>
 
-## Contato
+<br/><br/>
 
-marshalfilho@gmail.com · [fiqueinoazul.com.br](https://fiqueinoazul.com.br)
+<img src="assets/secao-06.svg" alt="06 · Contato" width="100%"/>
+
+<br/>
+
+**[LinkedIn](https://www.linkedin.com/in/marshal-cardoso-25081b20a)** · [marshalfilho@gmail.com](mailto:marshalfilho@gmail.com) · [fiqueinoazul.com.br](https://fiqueinoazul.com.br)
+
+<img src="assets/rodape.svg" alt="" width="100%"/>
+
+</div>

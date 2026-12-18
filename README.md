@@ -5,6 +5,7 @@
 <a href="https://www.linkedin.com/in/marshal-cardoso-25081b20a"><img src="https://img.shields.io/badge/LinkedIn-0d1a2e?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn"/></a>
 <a href="mailto:marshalfilho@gmail.com"><img src="https://img.shields.io/badge/E--mail-0d1a2e?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="E-mail"/></a>
 <a href="https://fiqueinoazul.com.br"><img src="https://img.shields.io/badge/Fiquei_no_Azul-0d1a2e?style=for-the-badge&logo=googlechrome&logoColor=34d399" alt="Fiquei no Azul"/></a>
+<a href="curriculo.pdf"><img src="https://img.shields.io/badge/Baixar_currículo-0d1a2e?style=for-the-badge&logo=readdotcv&logoColor=3b82f6" alt="Currículo"/></a>
 
 <br/><br/>
 
@@ -37,7 +38,7 @@
 
 <br/>
 
-**[LinkedIn](https://www.linkedin.com/in/marshal-cardoso-25081b20a)** · [marshalfilho@gmail.com](mailto:marshalfilho@gmail.com) · [fiqueinoazul.com.br](https://fiqueinoazul.com.br)
+**[LinkedIn](https://www.linkedin.com/in/marshal-cardoso-25081b20a)** · [marshalfilho@gmail.com](mailto:marshalfilho@gmail.com) · [fiqueinoazul.com.br](https://fiqueinoazul.com.br) · [Currículo (PDF)](curriculo.pdf)
 
 <img src="assets/rodape.svg" alt="" width="100%"/>
 

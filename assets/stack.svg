@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="356" viewBox="0 0 840 356" fill="none">
+<style>text{font-family:'Segoe UI','Inter',Ubuntu,'Helvetica Neue',Arial,sans-serif} .m{font-family:'JetBrains Mono','SFMono-Regular',Consolas,'DejaVu Sans Mono',monospace}</style>
+<defs><linearGradient id="gMarca" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b82f6"/><stop offset="0.55" stop-color="#38bdf8"/><stop offset="1" stop-color="#34d399"/></linearGradient><linearGradient id="gPainel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10223b"/><stop offset="1" stop-color="#0d1a2e"/></linearGradient></defs>
+<rect x="0.5" y="0.5" width="839" height="355" rx="12" fill="url(#gPainel)" stroke="#1c3454"/>
+<text x="28" y="36" class="m" font-size="11.5" font-weight="700" fill="#34d399" letter-spacing="1.3">IA</text>
+<rect x="28" y="50" width="44" height="26" rx="7" fill="#08111f" stroke="#1c3454"/>
+<text x="39" y="67" class="m" font-size="12" fill="#e6eef8">RAG</text>
+<rect x="80" y="50" width="81" height="26" rx="7" fill="#08111f" stroke="#1c3454"/>
+<text x="91" y="67" class="m" font-size="12" fill="#e6eef8">pgvector</text>
+<rect x="169" y="50" width="88" height="26" rx="7" fill="#08111f" stroke="#1c3454"/>
+<text x="180" y="67" class="m" font-size="12" fill="#e6eef8">LangChain</text>
+<rect x="264" y="50" width="88" height="26" rx="7" fill="#08111f" stroke="#1c3454"/>
+<text x="275" y="67" class="m" font-size="12" fill="#e6eef8">LangGraph</text>
+<rect x="360" y="50" width="66" height="26" rx="7" fill="#08111f" stroke="#1c3454"/>
+<text x="371" y="67" class="m" font-size="12" fill="#e6eef8">Gemini</text>
+<rect x="434" y="50" width="66" height="26" rx="7" fill="#08111f" stroke="#1c3454"/>
+<text x="445" y="67" class="m" font-size="12" fill="#e6eef8">OpenAI</text>
+<rect x="508" y="50" width="81" height="26" rx="7" fill="#08111f" stroke="#1c3454"/>
+<text x="519" y="67" class="m" font-size="12" fill="#e6eef8">DeepSeek</text>
+<rect x="597" y="50" width="73" height="26" rx="7" fill="#08111f" stroke="#1c3454"/>
+<text x="608" y="67" class="m" font-size="12" fill="#e6eef8">Whisper</text>
+<rect x="678" y="50" width="95" height="26" rx="7" fill="#08111f" stroke="#1c3454"/>
+<text x="689" y="67" class="m" font-size="12" fill="#e6eef8">Guardrails</text>
+<rect x="28" y="84" width="103" height="26" rx="7" fill="#08111f" stroke="#1c3454"/>
+<text x="39" y="101" class="m" font-size="12" fill="#e6eef8">Claude Code</text>
+<text x="28" y="146" class="m" font-size="11.5" font-weight="700" fill="#38bdf8" letter-spacing="1.3">BACK-END</text>
+<rect x="28" y="160" width="66" height="26" rx="7" fill="#08111f" stroke="#1c3454"/>
+<text x="39" y="177" class="m" font-size="12" fill="#e6eef8">Python</text>
+<rect x="102" y="160" width="73" height="26" rx="7" fill="#08111f" stroke="#1c3454"/>
+<text x="113" y="177" class="m" font-size="12" fill="#e6eef8">FastAPI</text>
+<rect x="183" y="160" width="73" height="26" rx="7" fill="#08111f" stroke="#1c3454"/>
+<text x="194" y="177" class="m" font-size="12" fill="#e6eef8">Laravel</text>
+<rect x="264" y="160" width="66" height="26" rx="7" fill="#08111f" stroke="#1c3454"/>
+<text x="275" y="177" class="m" font-size="12" fill="#e6eef8">Kotlin</text>
+<rect x="338" y="160" width="103" height="26" rx="7" fill="#08111f" stroke="#1c3454"/>
+<text x="349" y="177" class="m" font-size="12" fill="#e6eef8">Spring Boot</text>
+<rect x="449" y="160" width="95" height="26" rx="7" fill="#08111f" stroke="#1c3454"/>
+<text x="460" y="177" class="m" font-size="12" fill="#e6eef8">PostgreSQL</text>
+<rect x="552" y="160" width="59" height="26" rx="7" fill="#08111f" stroke="#1c3454"/>
+<text x="563" y="177" class="m" font-size="12" fill="#e6eef8">Redis</text>
+<text x="28" y="222" class="m" font-size="11.5" font-weight="700" fill="#3b82f6" letter-spacing="1.3">FRONT-END</text>
+<rect x="28" y="236" width="59" height="26" rx="7" fill="#08111f" stroke="#1c3454"/>
+<text x="39" y="253" class="m" font-size="12" fill="#e6eef8">Vue 3</text>
+<rect x="95" y="236" width="66" height="26" rx="7" fill="#08111f" stroke="#1c3454"/>
+<text x="106" y="253" class="m" font-size="12" fill="#e6eef8">Nuxt 3</text>
+<rect x="169" y="236" width="95" height="26" rx="7" fill="#08111f" stroke="#1c3454"/>
+<text x="180" y="253" class="m" font-size="12" fill="#e6eef8">TypeScript</text>
+<rect x="272" y="236" width="59" height="26" rx="7" fill="#08111f" stroke="#1c3454"/>
+<text x="283" y="253" class="m" font-size="12" fill="#e6eef8">Pinia</text>
+<text x="28" y="298" class="m" font-size="11.5" font-weight="700" fill="#38bdf8" letter-spacing="1.3">INFRA E TESTES</text>
+<rect x="28" y="312" width="66" height="26" rx="7" fill="#08111f" stroke="#1c3454"/>
+<text x="39" y="329" class="m" font-size="12" fill="#e6eef8">Docker</text>
+<rect x="102" y="312" width="124" height="26" rx="7" fill="#08111f" stroke="#1c3454"/>
+<text x="113" y="329" class="m" font-size="12" fill="#e6eef8">GitHub Actions</text>
+<rect x="234" y="312" width="88" height="26" rx="7" fill="#08111f" stroke="#1c3454"/>
+<text x="245" y="329" class="m" font-size="12" fill="#e6eef8">Cloud Run</text>
+<rect x="330" y="312" width="95" height="26" rx="7" fill="#08111f" stroke="#1c3454"/>
+<text x="341" y="329" class="m" font-size="12" fill="#e6eef8">Prometheus</text>
+<rect x="433" y="312" width="73" height="26" rx="7" fill="#08111f" stroke="#1c3454"/>
+<text x="444" y="329" class="m" font-size="12" fill="#e6eef8">Grafana</text>
+<rect x="515" y="312" width="73" height="26" rx="7" fill="#08111f" stroke="#1c3454"/>
+<text x="526" y="329" class="m" font-size="12" fill="#e6eef8">Cypress</text>
+<rect x="596" y="312" width="95" height="26" rx="7" fill="#08111f" stroke="#1c3454"/>
+<text x="607" y="329" class="m" font-size="12" fill="#e6eef8">Playwright</text>
+</svg>
